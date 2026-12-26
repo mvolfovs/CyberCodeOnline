@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Le dernier rempart</string>
+    <color name="fond">#E8737A</color>
+    <style name="Jeu" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#2C1830</item>
+    </style>
+</resources>
