@@ -113,13 +113,14 @@ const UPS=[
   {id:'archd',n:'Entraînement',   c:50,k:1.45,max:8, t:l=>`Dégâts des archers : ${val.archd(l)}`},
   {id:'wall',n:'Maçonnerie',      c:45,k:1.4, max:10,t:l=>`Solidité du mur : ${val.wall(l)}`},
   {id:'oil', n:'Huile bouillante',c:80,k:1.55,max:6, t:l=>`Dégâts par seconde au pied du mur : ${val.oil(l)}`},
-  {id:'mag', n:'Grimoire',        c:75,k:1.6, max:5, t:l=>`Puissance des sorts : ${pct(1+.35*l)}`},
+  {id:'mag', n:'Grimoire',        c:75,k:1.6, max:5, t:l=>`Puissance des sorts : ${pct(val.mag(l))}`},
 ];
-const val={dmg:l=>10+4*l+Math.floor(l*l*.3),rate:l=>2.6+.45*l,archd:l=>7+4*l,wall:l=>120+50*l,oil:l=>l*9};
+const val={dmg:l=>10+4*l+Math.floor(l*l*.3),rate:l=>2.6+.45*l,archd:l=>7+4*l,wall:l=>120+50*l,oil:l=>l*9,mag:l=>1+.2*l};
+const METR=115, FROID=.45; // rayon du météore · vitesse restante sous Givre
 const POW=[
-  {id:'met',n:'Météore',cd:18,from:2,aim:1},
-  {id:'gel',n:'Givre',  cd:26,from:3},
-  {id:'mac',n:'Maçons', cd:34,from:5},
+  {id:'met',n:'Météore',cd:30,from:2,aim:1},
+  {id:'gel',n:'Givre',  cd:40,from:3},
+  {id:'mac',n:'Maçons', cd:55,from:5},
 ];
 
 /* ───────── État ───────── */
@@ -173,7 +174,8 @@ function at(e){const y=lerp(HOR+12,WALL-4,e.d),s=lerp(.5,1.12,e.d)*e.f.size*unit
   return{x:W/2+(e.x-.5)*W*lerp(.62,.93,e.d),y:y-fl,s,cy:y-fl-28*s,r:23*s,g:y}}
 
 function begin(){
-  foes=[];shots=[];bits=[];texts=[];rocks=[];arm=null;tw=0;queue=plan(G.wave);G.cd={met:0,gel:0,mac:0};
+  foes=[];shots=[];bits=[];texts=[];rocks=[];arm=null;tw=0;queue=plan(G.wave);G.cd={met:0,gel:0,mac:0,...G.cd}; // la recharge continue d’une vague à l’autre
+  
   aim.down=false;mode='jeu';ui();sfx('cor');say('Vague '+G.wave+(queue.some(q=>FOES[q.k].boss)?' : un colosse approche':''));
 }
 let sayT;
@@ -204,10 +206,10 @@ function boom(x,y,r,d,not){
 function puff(x,y,n,c,v){if(calm)n=Math.ceil(n/3);for(let i=0;i<n&&bits.length<420;i++){const a=rnd(TAU),s=rnd(.2,1)*v;bits.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s-v*.4,l:rnd(.3,.7),m:.7,c,r:rnd(2,5)})}}
 function dent(d,x){G.hp-=d*MODES[G.mode].dmg;shake=Math.max(shake,Math.min(9,d*.4));puff(x,WALL+4,6,'#8a7390',150);sfx('mur');if(G.hp<=0){G.hp=0;lose()}}
 function cast(id){
-  const p=POW.find(q=>q.id===id);if(mode!=='jeu'||G.wave<p.from||G.cd[id]>0)return;const m=1+.35*G.up.mag;
-  if(id==='met')rocks.push({x:aim.x,y:clamp(aim.y,HOR+30,WALL-20),t:.55,d:(75+G.wave*9)*m,r:150*unit()});
-  if(id==='gel'){for(const e of foes)e.slow=4.5*m;sfx('gel');for(let i=0;i<40;i++)puff(rnd(W),rnd(HOR,WALL),1,'#9fdcf0',80)}
-  if(id==='mac'){G.hp=Math.min(maxHp(),G.hp+maxHp()*.22*m);sfx('soin');for(let i=0;i<20;i++)puff(rnd(W),WALL+20,1,'#f2b33d',120)}
+  const p=POW.find(q=>q.id===id);if(mode!=='jeu'||G.wave<p.from||G.cd[id]>0)return;const m=val.mag(G.up.mag);
+  if(id==='met')rocks.push({x:aim.x,y:clamp(aim.y,HOR+30,WALL-20),t:.55,d:(50+G.wave*7)*m,r:METR*unit()});
+  if(id==='gel'){for(const e of foes)e.slow=(e.f.boss?1.5:3)*m;sfx('gel');for(let i=0;i<40;i++)puff(rnd(W),rnd(HOR,WALL),1,'#9fdcf0',80)}
+  if(id==='mac'){G.hp=Math.min(maxHp(),G.hp+maxHp()*.12*m);sfx('soin');for(let i=0;i<20;i++)puff(rnd(W),WALL+20,1,'#f2b33d',120)}
   G.cd[id]=p.cd;arm=null;ui();
 }
 function press(id){const p=POW.find(q=>q.id===id);if(mode!=='jeu'||G.wave<p.from||G.cd[id]>0)return;if(p.aim)arm=arm===id?null:id;else cast(id);ui()}
@@ -224,7 +226,7 @@ function step(dt){
 
   for(const e of foes){
     e.hit=Math.max(0,e.hit-dt*6);e.atk=Math.max(0,e.atk-dt*3);e.slow=Math.max(0,e.slow-dt);
-    const q=e.slow?.2:1,stop=e.f.stop||1;e.ph+=dt*q*(e.k==='loup'?13:e.f.boss?4:8);
+    const q=e.slow?FROID:1,stop=e.f.stop||1;e.ph+=dt*q*(e.k==='loup'?13:e.f.boss?4:8);
     if(e.d<stop){e.d=Math.min(stop,e.d+e.sp*q*dt);if(e.k==='loup')e.x=clamp(e.x+Math.sin(e.ph*.28)*.22*q*dt,.04,.96)}
     else{
       e.cd-=dt*q;const p=at(e);
@@ -435,7 +437,7 @@ const CR=Array.from({length:12},(_,i)=>{const r=seeded(i+99),p=[];let x=r(),y=.1
 function draw(){
   const k=cv.width/W;g.setTransform(k,0,0,k,0,0);g.drawImage(back,0,0,W,H);
   g.save();if(shake&&!calm)g.translate(rnd(-shake,shake)*.6,rnd(-shake,shake)*.6);
-  if(arm&&mode==='jeu'){const y=clamp(aim.y,HOR+30,WALL-20),R=150*unit();g.strokeStyle='#c4263a';g.lineWidth=4;g.setLineDash([14,10]);g.beginPath();g.ellipse(aim.x,y,R,R*.77,0,0,TAU);g.stroke();g.setLineDash([])}
+  if(arm&&mode==='jeu'){const y=clamp(aim.y,HOR+30,WALL-20),R=METR*unit();g.strokeStyle='#c4263a';g.lineWidth=4;g.setLineDash([14,10]);g.beginPath();g.ellipse(aim.x,y,R,R*.77,0,0,TAU);g.stroke();g.setLineDash([])}
   for(const e of foes.slice().sort((a,b)=>a.d-b.d))foe(e);
   for(const r of rocks){const t=r.t/.55,x=r.x+t*280,y=r.y-t*620;el(g,r.x,r.y,r.r*(1-t*.6),r.r*.6*(1-t*.6),'#7a2b4540');for(let i=6;i>=0;i--)el(g,x+i*15,y-i*34,30-i*3.6,30-i*3.6,i>3?'#c4263a88':i?'#f2843dcc':'#5a3040');el(g,x-6,y-5,12,10,'#ffb347')}
   for(const s of shots){if(s.foe){if(s.fire){el(g,s.x,s.y,13,13,s.c);el(g,s.x,s.y,7,7,'#fff3a8')}else{const a=Math.atan2(WALL-s.y0,s.x1-s.x0)+(s.t-.5)*.8;li(g,'#2c1830',3,s.x,s.y,s.x-Math.cos(a)*30,s.y-Math.sin(a)*30)}continue}
