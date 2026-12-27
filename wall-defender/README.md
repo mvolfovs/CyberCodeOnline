@@ -1,6 +1,7 @@
 # Le dernier rempart
 
 Jeu de défense de rempart : visez avec la baliste, repoussez les vagues, dépensez l'or entre deux assauts.
+Deux mondes de 20 vagues, un arbre de talents permanent et un village qui produit même application fermée (8 h au plus).
 
 - `web/` : le jeu complet (HTML et canvas, sans dépendance). Ouvrir `web/index.html` dans un navigateur suffit.
 - `android/` : l'application Android, qui embarque `web/` et fonctionne hors ligne. Android 8.0 minimum.
@@ -16,6 +17,6 @@ L'APK est créé dans `android/app/build/outputs/apk/debug/`.
 
 ## Régler la difficulté
 
-Ennemis (`FOES`), améliorations (`UPS`), sorts (`POW`) et modes (`MODES`) sont regroupés en haut du script de `web/index.html`.
+Dans `web/index.html` : ennemis (`FOES`), améliorations (`UPS`), sorts (`POW`), modes (`MODES`), talents (`TREE`), village (`VIL`) et vie des ennemis selon la vague (`hard`, `HP2`).
 
 Polices Grenze et Grenze Gotisch : licence SIL OFL, voir `web/fonts/OFL.txt`.
