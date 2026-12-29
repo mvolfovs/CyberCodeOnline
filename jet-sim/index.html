@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Tramontane</title>
+<meta name="claude:search" content="Un simulateur de vol de jet jouable dans le navigateur, en 3D temps réel. On décolle d'une piste côtière en vol libre ou on court contre trois avions IA à travers des portes, au clavier, à la manette ou au tactile. Archipel montagneux procédural, océan, nuages volumétriques, postcombustion, HUD. Aussi : jeu d'avion de chasse, flight simulator, air race.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@500&display=swap"><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script></head>
+<body data-mode="load">
+<canvas id="gl"></canvas><canvas id="hud"></canvas>
+<div id="race"><span id="pos">4/4</span><span id="lap">Porte 0/17</span><span id="time">0:00.00</span></div>
+<div id="msg" role="status"><b></b><span></span></div>
+<div id="touch"><div id="zone" class="t"><div id="stick"><i></i></div></div><div id="thr" class="t"><span>Gaz</span></div>
+<div class="pad t"><button data-act="cam">Vue</button><button data-act="flaps">Volets</button><button data-act="gear">Train</button><button data-hold="brake">Frein</button><button data-hold="ab" style="grid-column:span 2">Postcombustion</button></div>
+<button id="ptop" data-act="pause">Pause</button></div>
+<section class="screen" id="menu"><div><h1>Tramontane</h1><p>Un jet, un archipel, et le vent dans le dos.</p></div>
+<div><div class="go"><button class="main" id="go-race">Course</button><button class="main" id="go-free" style="background:var(--ink)">Vol libre</button></div><p id="best"></p>
+<div class="opts"><div><span>Heure</span><button data-set="time:matin">Matin</button><button data-set="time:midi">Midi</button><button data-set="time:soir">Soir</button></div>
+<div><span>Assistance</span><button data-set="assist:true">Oui</button><button data-set="assist:false">Non</button></div>
+<div><span>Manche</span><button data-set="inv:false">Avion</button><button data-set="inv:true">Inversé</button></div>
+<div><span>Qualité</span><button data-set="q:basse">Basse</button><button data-set="q:moyenne">Moyenne</button><button data-set="q:haute">Haute</button></div></div>
+<p class="keys"><kbd>↑ ↓ ← →</kbd> manche, <kbd>Z</kbd> <kbd>S</kbd> gaz, <kbd>Maj</kbd> postcombustion, <kbd>Q</kbd> <kbd>D</kbd> palonnier, <kbd>Espace</kbd> freins, <kbd>G</kbd> train, <kbd>F</kbd> volets, <kbd>C</kbd> vue, <kbd>R</kbd> recommencer, <kbd>P</kbd> pause, <kbd>M</kbd> son. Manette prise en charge.</p></div></section>
+<section class="screen" id="pause"><h2>Pause</h2><button class="main" id="resume">Reprendre</button><button id="pause-reset">Repartir</button><button id="quit">Quitter vers le menu</button></section>
+<section class="screen" id="end"><h2 id="end-t">Victoire</h2><p id="end-s"></p><button class="main" id="end-again">Nouvelle course</button><button id="end-menu">Menu</button></section>
+<div id="load"><h1>Tramontane</h1><p id="say">Chargement</p><div id="bar"><i></i></div></div>
+<script type="module" src="js/main.js" onerror="document.getElementById('load').className='err';document.getElementById('say').textContent='Un fichier du jeu n’a pas pu être chargé. Vérifiez la connexion et rechargez la page.'"></script></body></html>
