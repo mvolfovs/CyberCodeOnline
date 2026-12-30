@@ -1,0 +1,689 @@
+// Répertoire d'ouvertures.
+//
+// # Nom de l'ouverture
+// id, camp (blancs|noirs), eco, niveau (1 à 3), idee, plan (répétable)
+// == identifiant | Nom de la variante
+// Coups en notation anglaise (K Q R B N), commentaire {en français} après le coup.
+//
+// Ne pas renommer un identifiant : la progression de l'utilisateur y est rattachée.
+
+# Partie italienne
+id: italienne
+camp: blancs
+eco: C50–C59
+niveau: 1
+idee: Développer vite ses pièces et viser f7, le point faible du roi noir. L'ouverture idéale pour débuter avec 1.e4.
+plan: Jouer c3 puis d4 pour occuper le centre.
+plan: Roquer tôt et placer une tour en e1.
+plan: Dans les lignes calmes, manœuvrer le cavalier par d2-f1-g3.
+== giuoco-piano | Giuoco Piano (c3 et d4)
+1. e4 {Occupe le centre et ouvre la diagonale du fou f1 et de la dame.} e5
+2. Nf3 {Développe en attaquant le pion e5.} Nc6 {Défend e5.}
+3. Bc4 {Le fou italien vise f7, défendu seulement par le roi.} Bc5
+4. c3 {Prépare d4 pour construire un centre de pions.} Nf6 {Contre-attaque e4.}
+5. d4 {Le coup thématique : on ouvre le centre avec gain de temps sur le fou c5.} exd4
+6. cxd4 {Les Blancs ont deux pions au centre.} Bb4+ {La seule bonne réponse : un échec, sinon le centre blanc avance.}
+7. Bd2 {Pare l'échec simplement et sans risque.} Bxd2+
+8. Nbxd2 {Reprend en développant et en protégeant e4.} d5 {Coup clé des Noirs : il faut casser le centre blanc.}
+9. exd5 Nxd5
+10. Qb3 {Pression double sur d5 et f7.} Nce7 {Soutient le cavalier d5.}
+11. O-O O-O
+12. Rfe1 {Les Blancs ont un pion isolé en d4, mais des pièces très actives.}
+== pianissimo | Giuoco Pianissimo (d3)
+1. e4 e5
+2. Nf3 Nc6
+3. Bc4 Bc5
+4. c3 {Garde l'option d4 pour plus tard et libère c2 pour le fou.} Nf6
+5. d3 {La version lente et moderne : on protège e4 avant tout.} d6
+6. O-O O-O
+7. Re1 {Soutient e4 et libère f1 pour le cavalier.} a6 {Prépare la retraite du fou en a7.}
+8. Bb3 {Évite ...Ca5 ou ...d5 avec gain de temps.} Ba7
+9. h3 {Empêche le clouage par ...Fg4.} h6
+10. Nbd2 {Début du voyage du cavalier vers l'aile roi.} Re8
+11. Nf1 {Le cavalier ira en g3 ou e3, d'où il vise f5.}
+== deux-cavaliers | Deux cavaliers, 4.Cg5
+1. e4 e5
+2. Nf3 Nc6
+3. Bc4 Nf6 {La défense des deux cavaliers : les Noirs attaquent e4 aussitôt.}
+4. Ng5 {Attaque f7 une deuxième fois. Agressif et très testé.} d5 {La seule bonne défense : couper la diagonale du fou.}
+5. exd5 Na5 {Le meilleur coup : chasser le fou. Reprendre en d5 est très risqué.}
+6. Bb5+ {Échec avant de se retirer, pour abîmer les pions noirs.} c6
+7. dxc6 bxc6
+8. Be2 {Recule en sécurité, avec un pion d'avance.} h6
+9. Nf3 e4 {Les Noirs gagnent des temps en échange du pion.}
+10. Ne5 {Le cavalier trouve une case centrale.} Bd6
+11. d4 {Consolide le cavalier.} exd3 {Prise en passant.}
+12. Nxd3 {Les Blancs gardent le pion de plus ; les Noirs ont l'activité.}
+== foie-gras | Attaque Fegatello (Foie gras)
+1. e4 e5
+2. Nf3 Nc6
+3. Bc4 Nf6
+4. Ng5 d5
+5. exd5 Nxd5 {Naturel, mais dangereux : les Blancs ont un sacrifice célèbre.}
+6. Nxf7 {Le sacrifice ! Le roi noir est attiré au centre.} Kxf7
+7. Qf3+ {Échec et attaque du cavalier d5, cloué par le fou c4.} Ke6 {Obligé pour garder le cavalier.}
+8. Nc3 {Ajoute un attaquant sur d5.} Ncb4 {Défend d5 et menace ...Cxc2+.}
+9. Qe4 {Maintient la pression sur d5 et e5, et protège c2.} c6
+10. a3 {Chasse le défenseur.} Na6
+11. d4 {Ouvre le centre contre le roi exposé.} Nac7
+12. Bf4 {Toutes les pièces participent à l'attaque, e5 va tomber.}
+== evans | Gambit Evans
+1. e4 e5
+2. Nf3 Nc6
+3. Bc4 Bc5
+4. b4 {Un pion offert pour gagner du temps et dominer le centre.} Bxb4
+5. c3 {Chasse le fou et prépare d4.} Ba5
+6. d4 {Le centre s'ouvre pendant que les Noirs sont en retard de développement.} exd4
+7. O-O {La sécurité du roi avant la reprise du pion.} Nge7
+8. cxd4 d5 {Les Noirs rendent le pion pour respirer.}
+9. exd5 Nxd5
+10. Ba3 {Contrôle f8 : les Noirs ne peuvent plus roquer facilement.}
+
+# Partie espagnole
+id: espagnole
+camp: blancs
+eco: C60–C99
+niveau: 2
+idee: Mettre une pression durable sur le cavalier c6, défenseur du pion e5. Une ouverture riche, jouée par tous les champions du monde.
+plan: Construire le centre avec c3 et d4.
+plan: Conserver le fou de cases blanches en c2 pour attaquer l'aile roi.
+plan: Manœuvrer le cavalier b1 par d2-f1-g3.
+== fermee | Défense fermée (Tchigorine)
+1. e4 e5
+2. Nf3 Nc6
+3. Bb5 {Attaque le défenseur du pion e5.} a6 {La défense Morphy : on demande au fou ce qu'il veut faire.}
+4. Ba4 {Maintient la pression.} Nf6
+5. O-O {Le pion e4 est indirectement protégé.} Be7
+6. Re1 {Protège e4 pour de bon : la prise en c6 suivie de Cxe5 devient une menace.} b5
+7. Bb3 d6
+8. c3 {Prépare d4 et offre la case c2 au fou.} O-O
+9. h3 {Empêche ...Fg4 avant de jouer d4.} Na5 {Chasse le fou et libère le pion c.}
+10. Bc2 {Le fou est précieux : on le garde.} c5
+11. d4 {Le centre idéal est en place.} Qc7 {Protège e5.}
+12. Nbd2 {Le cavalier part vers f1 puis g3 ou e3.}
+== berlin | Mur de Berlin
+1. e4 e5
+2. Nf3 Nc6
+3. Bb5 Nf6 {La défense berlinoise, réputée très solide.}
+4. O-O {On laisse prendre e4 : la colonne e va s'ouvrir.} Nxe4
+5. d4 {Ouvre le centre plutôt que de reprendre tout de suite.} Nd6 {Attaque le fou b5.}
+6. Bxc6 {Double les pions noirs.} dxc6
+7. dxe5 Nf5
+8. Qxd8+ {Le roi noir perd le droit au roque.} Kxd8
+9. Nc3 {Finale complexe : majorité blanche à l'aile roi contre la paire de fous.} Ke8
+10. h3 {Prépare g4 pour chasser le cavalier et avancer la majorité.}
+== echange | Variante d'échange
+1. e4 e5
+2. Nf3 Nc6
+3. Bb5 a6
+4. Bxc6 {On donne la paire de fous pour abîmer la structure noire.} dxc6 {Reprendre vers le bord ouvre les lignes des deux fous.}
+5. O-O {Menace maintenant réellement le pion e5.} f6 {Défend e5 solidement.}
+6. d4 {Ouvre le centre et crée une majorité à l'aile roi.} exd4
+7. Nxd4 c5
+8. Nb3 Qxd1
+9. Rxd1 {En finale, la majorité de pions blanche à l'aile roi est un atout durable.}
+== ouverte | Défense ouverte
+1. e4 e5
+2. Nf3 Nc6
+3. Bb5 a6
+4. Ba4 Nf6
+5. O-O Nxe4 {Les Noirs prennent le pion pour obtenir un jeu actif.}
+6. d4 {Ouvre le centre contre le roi non roqué.} b5
+7. Bb3 d5 {Soutient le cavalier e4.}
+8. dxe5 {Récupère le pion.} Be6
+9. c3 {Donne la case c2 au fou.} Bc5
+10. Nbd2 {Conteste le cavalier e4.} O-O
+11. Bc2 {Attaque e4 une nouvelle fois et vise h7.}
+
+# Partie écossaise
+id: ecossaise
+camp: blancs
+eco: C45
+niveau: 1
+idee: Ouvrir le centre dès le troisième coup. Peu de théorie, des plans clairs et un jeu de pièces libre.
+plan: Profiter de l'avantage d'espace donné par e4 ou e5.
+plan: Se développer vite et roquer, le centre étant ouvert.
+== mieses | Variante Mieses (4...Cf6)
+1. e4 e5
+2. Nf3 Nc6
+3. d4 {Ouvre immédiatement le centre.} exd4
+4. Nxd4 {Un cavalier fort au centre.} Nf6 {Attaque e4.}
+5. Nxc6 {Prépare e5 : sans cet échange, le pion e5 serait simplement pris.} bxc6
+6. e5 {Chasse le cavalier et gagne de l'espace.} Qe7 {Cloue le pion e5 sur la colonne.}
+7. Qe2 {Protège e5 et abrite le roi : le cavalier f6 est maintenant attaqué.} Nd5
+8. c4 {Attaque encore le cavalier.} Ba6 {Cloue le pion c4 à la dame e2.}
+9. b3 {Soutient c4. Position tendue où les deux dames gênent leur camp.}
+== classique | Variante classique (4...Fc5)
+1. e4 e5
+2. Nf3 Nc6
+3. d4 exd4
+4. Nxd4 Bc5 {Attaque le cavalier d4.}
+5. Be3 {Défend et menace une découverte par Cxc6.} Qf6 {Troisième attaquant sur d4.}
+6. c3 {Soutient solidement d4.} Nge7
+7. Bc4 {Développe le fou sur sa meilleure diagonale.} O-O
+8. O-O {Les Blancs ont le centre et un développement harmonieux.}
+== steinitz | Variante Steinitz (4...Dh4)
+1. e4 e5
+2. Nf3 Nc6
+3. d4 exd4
+4. Nxd4 Qh4 {Attaque e4 tout de suite, au prix du développement.}
+5. Nc3 {Défend e4 en développant.} Bb4 {Cloue le cavalier pour regagner la pression sur e4.}
+6. Be2 {On offre le pion pour gagner du temps.} Qxe4
+7. Nb5 {Menace la fourchette en c7.} Bxc3+
+8. bxc3 Kd8 {Protège c7, mais renonce au roque.}
+9. O-O {Excellente compensation : paire de fous et roi noir coincé au centre.}
+
+# Gambit dame
+id: gambit-dame
+camp: blancs
+eco: D06–D69
+niveau: 2
+idee: Attaquer le pion d5 par l'aile pour prendre le contrôle du centre. Le pion c4 n'est pas un vrai sacrifice : on le récupère presque toujours.
+plan: Dans l'échange, lancer l'attaque de minorité b4-b5.
+plan: Si les Noirs prennent en c4, récupérer le pion avec e3 et Fxc4.
+plan: Viser la poussée e4 quand elle est bien préparée.
+== echange | Refusé, variante d'échange
+1. d4 {Occupe le centre avec un pion déjà protégé par la dame.} d5
+2. c4 {Le gambit dame : on attaque d5.} e6 {Les Noirs soutiennent d5, mais enferment le fou c8.}
+3. Nc3 {Met la pression sur d5.} Nf6
+4. cxd5 {Fixe la structure de pions.} exd5
+5. Bg5 {Cloue le cavalier défenseur de d5.} Be7
+6. e3 c6
+7. Bd3 {Le fou prend la belle diagonale avant ...Ff5.} Nbd7
+8. Qc2 {Contrôle f5 et vise h7.} O-O
+9. Nf3 Re8
+10. O-O Nf8 {Protège h7 et libère le fou c8.}
+11. Rab1 {Prépare b4-b5 : l'attaque de minorité, pour affaiblir c6.}
+== accepte | Gambit accepté
+1. d4 d5
+2. c4 dxc4 {Les Noirs prennent, mais cèdent le centre.}
+3. Nf3 {Empêche ...e5 avant de récupérer le pion.} Nf6
+4. e3 {Ouvre la diagonale du fou vers c4.} e6
+5. Bxc4 {Le pion est récupéré.} c5 {Les Noirs attaquent aussitôt le centre.}
+6. O-O a6 {Prépare ...b5 avec gain de temps.}
+7. Bb3 {Recule d'avance pour enlever du sel à ...b5.} Nc6
+8. Nc3 {Développement fluide ; d4 reste solide.}
+== piege | Punir la défense du pion c4
+1. d4 d5
+2. c4 dxc4
+3. e3 {Attaque directement le pion c4.} b5 {L'erreur classique : vouloir garder le pion.}
+4. a4 {Attaque la base de la chaîne.} c6
+5. axb5 {Ouvre la grande diagonale.} cxb5
+6. Qf3 {Double effet : la tour a8 est attaquée et les Noirs perdent au moins une pièce.}
+== slave | Contre la défense slave
+1. d4 d5
+2. c4 c6 {Soutient d5 sans enfermer le fou c8.}
+3. Nf3 Nf6
+4. Nc3 dxc4 {Menace de garder le pion par ...b5.}
+5. a4 {Empêche ...b5.} Bf5 {Le fou sort avant ...e6.}
+6. e3 {Prépare la reprise en c4.} e6
+7. Bxc4 Bb4
+8. O-O O-O
+9. Qe2 {Prépare la poussée e4 pour prendre tout le centre.}
+
+# Système de Londres
+id: londres
+camp: blancs
+eco: D02
+niveau: 1
+idee: Un schéma solide jouable contre presque tout : fou en f4, pions en e3 et c3. Peu de théorie à retenir.
+plan: Sortir le fou en f4 avant de jouer e3.
+plan: Installer un cavalier en e5 et attaquer l'aile roi.
+plan: Former la pyramide de pions c3-d4-e3.
+== principal | Schéma principal
+1. d4 d5
+2. Bf4 {Le fou sort avant que e3 ne lui ferme la porte.} Nf6
+3. e3 c5 {La réaction la plus critique contre d4.}
+4. c3 {La pyramide : d4 est en béton.} Nc6
+5. Nd2 {Ce cavalier d'abord, pour pouvoir répondre à ...Db6.} e6
+6. Ngf3 Bd6 {Propose l'échange du bon fou.}
+7. Bg3 {On garde la tension : si les Noirs prennent, la colonne h s'ouvre.} O-O
+8. Bd3 {Vise h7.} b6
+9. Ne5 {Le cavalier domine ; f4 puis l'attaque à l'aile roi peuvent suivre.}
+== db6 | Contre ...Db6
+1. d4 d5
+2. Bf4 Nf6
+3. e3 c5
+4. c3 Nc6
+5. Nd2 Qb6 {Attaque b2, laissé sans défense par le fou.}
+6. Qb3 {La réponse standard : proposer l'échange des dames.} c4 {Gagne de l'espace en chassant la dame.}
+7. Qc2 {La dame contrôle f5 et soutient e4.} g6 {Prépare ...Ff5 avec soutien.}
+8. Ngf3 Bf5
+9. Qc1 {Recule calmement ; on contestera le centre plus tard par b3 ou Ch4.}
+== est-indienne | Contre ...g6 (schéma est-indien)
+1. d4 Nf6
+2. Bf4 g6
+3. e3 Bg7
+4. Nf3 O-O
+5. Be2 {Développement sobre : le fou serait mal placé en d3 après ...e5.} d6 {Prépare ...e5.}
+6. h3 {Offre la retraite h2 au fou f4.} c5
+7. c3 {Consolide d4 face au fou g7.} Nc6
+8. O-O {Structure très solide, sans faiblesse.}
+== symetrique | Contre ...Ff5
+1. d4 d5
+2. Bf4 Bf5 {Les Noirs copient.}
+3. e3 e6
+4. c4 {Exploite l'absence du fou c8 : b7 est sans défense.} c6
+5. Nc3 Nf6
+6. Qb3 {Attaque b7.} Qb6
+7. c5 {Gagne de l'espace avec un temps sur la dame.} Qxb3
+8. axb3 {La colonne a s'ouvre : b4-b5 sera un plan puissant.}
+
+# Gambit du roi
+id: gambit-roi
+camp: blancs
+eco: C30–C39
+niveau: 3
+idee: Sacrifier le pion f pour dévier e5, prendre le centre et attaquer par la colonne f. Romantique et tranchant.
+plan: Jouer d4 et récupérer le pion f4.
+plan: Roquer vite pour activer la tour sur la colonne f.
+plan: Attention aux échecs en h4 : jouer Cf3 tôt.
+== kieseritzky | Accepté, Kieseritzky
+1. e4 e5
+2. f4 {Attaque e5 et ouvre la colonne f.} exf4
+3. Nf3 {Indispensable : empêche l'échec ...Dh4+.} g5 {Protège le pion f4.}
+4. h4 {Attaque la chaîne avant qu'elle ne se consolide.} g4
+5. Ne5 {Attaque g4 depuis une case centrale.} Nf6
+6. d4 {Construit le centre et attaque f4 avec le fou.} d6
+7. Nd3 {Le cavalier vise f4.} Nxe4
+8. Bxf4 {Le pion est récupéré ; le roi noir n'a plus d'abri sûr à l'aile roi.}
+== moderne | Accepté, défense moderne
+1. e4 e5
+2. f4 exf4
+3. Nf3 d5 {Rend un pion pour se développer librement.}
+4. exd5 Nf6
+5. Bc4 {Protège d5 en développant.} Nxd5
+6. O-O {Le roi est à l'abri et la tour vise la colonne f.}
+== refuse | Refusé (2...Fc5)
+1. e4 e5
+2. f4 Bc5 {Refuse le pion. Piège : fxe5 ? perdrait sur ...Dh4+.}
+3. Nf3 {Pare la menace d'échec : e5 est maintenant vraiment attaqué.} d6
+4. Nc3 Nf6
+5. Bc4 Nc6
+6. d3 {Développement harmonieux ; la colonne f servira plus tard.}
+
+# Sicilienne Najdorf
+id: najdorf
+camp: noirs
+eco: B90–B99
+niveau: 3
+idee: Déséquilibrer la partie dès le premier coup. Le petit coup ...a6 garde toutes les options. L'arme favorite de Fischer et de Kasparov.
+plan: Avancer ...b5 et jouer sur la colonne c semi-ouverte.
+plan: Contester le centre par ...e5 ou ...e6 selon le coup blanc.
+plan: Viser la poussée libératrice ...d5.
+== anglaise | Attaque anglaise (6.Fe3)
+1. e4 c5 {Contrôle d4 sans symétrie : les Noirs jouent pour gagner.}
+2. Nf3 d6 {Empêche e5 et prépare ...Cf6.}
+3. d4 cxd4 {Échange un pion de l'aile contre un pion central.}
+4. Nxd4 Nf6 {Attaque e4 et force Cc3.}
+5. Nc3 a6 {Le coup Najdorf : interdit b5 aux pièces blanches et prépare ...b5.}
+6. Be3 e5 {Chasse le cavalier et prend de l'espace.}
+7. Nb3 Be6 {Surveille d5, la case critique.}
+8. f3 Be7
+9. Qd2 O-O
+10. O-O-O Nbd7 {Développe et prépare ...b5 ou ...Cb6.}
+11. g4 b5 {Roques opposés : la course à l'attaque est lancée.}
+== fg5 | Variante 6.Fg5
+1. e4 c5
+2. Nf3 d6
+3. d4 cxd4
+4. Nxd4 Nf6
+5. Nc3 a6
+6. Bg5 e6 {Ici ...e5 affaiblirait trop d5 : on reste solide.}
+7. f4 Be7 {Décloue le cavalier.}
+8. Qf3 Qc7 {Contrôle e5 et la colonne c.}
+9. O-O-O Nbd7 {Soutient f6.}
+10. g4 b5 {Contre-attaque à l'aile dame, sans perdre de temps.}
+== fe2 | Variante classique (6.Fe2)
+1. e4 c5
+2. Nf3 d6
+3. d4 cxd4
+4. Nxd4 Nf6
+5. Nc3 a6
+6. Be2 e5 {Le fou e2 est passif : on prend l'espace au centre.}
+7. Nb3 Be7
+8. O-O O-O
+9. Be3 Be6 {Contrôle d5 et prépare la poussée ...d5.}
+== alapin | Contre l'Alapin (2.c3)
+1. e4 c5
+2. c3 Nf6 {Attaque e4 : le cavalier b1 n'a plus la case c3 pour le défendre.}
+3. e5 Nd5
+4. d4 cxd4
+5. Nf3 Nc6
+6. cxd4 d6 {Attaque le centre avancé.}
+7. Bc4 Nb6 {Gagne un temps sur le fou.}
+8. Bb5 dxe5
+9. Nxe5 Bd7 {Décloue c6 : les Noirs ont égalisé et visent le pion isolé d4.}
+
+# Sicilienne Dragon
+id: dragon
+camp: noirs
+eco: B70–B79
+niveau: 3
+idee: Placer le fou en g7 sur la grande diagonale, qui souffle le feu jusqu'à b2. Attaques mutuelles garanties.
+plan: Utiliser la colonne c et le sacrifice de qualité ...Txc3.
+plan: Installer un cavalier en c4 via e5.
+plan: Contre 9.O-O-O, réagir au centre par ...d5.
+== yougoslave | Attaque yougoslave (9.Fc4)
+1. e4 c5
+2. Nf3 d6
+3. d4 cxd4
+4. Nxd4 Nf6
+5. Nc3 g6 {Prépare le fianchetto du fou Dragon.}
+6. Be3 Bg7 {Surtout pas ...Cg4 ? à cause de Fb5+.}
+7. f3 O-O
+8. Qd2 Nc6
+9. Bc4 Bd7 {Libère c8 pour la tour.}
+10. O-O-O Rc8 {Pression sur la colonne c.}
+11. Bb3 Ne5 {Le cavalier vise c4.}
+12. h4 h5 {La variante Soltis : freine l'assaut sur la colonne h.}
+== centre | Variante 9.O-O-O
+1. e4 c5
+2. Nf3 d6
+3. d4 cxd4
+4. Nxd4 Nf6
+5. Nc3 g6
+6. Be3 Bg7
+7. f3 O-O
+8. Qd2 Nc6
+9. O-O-O d5 {Sans fou en c4, cette poussée centrale est possible.}
+10. exd5 Nxd5
+11. Nxc6 bxc6 {La colonne b s'ouvre vers le roi blanc.}
+12. Bd4 e5 {Ferme la diagonale au fou d4 avec gain de temps.}
+13. Bc5 Be6 {Développe et offre la qualité : le fou g7 vaudrait plus que la tour.}
+== classique | Variante classique (6.Fe2)
+1. e4 c5
+2. Nf3 d6
+3. d4 cxd4
+4. Nxd4 Nf6
+5. Nc3 g6
+6. Be2 Bg7
+7. O-O O-O
+8. Be3 Nc6
+9. Nb3 Be6 {Vise la case c4.}
+10. f4 Na5 {Va occuper c4 ou échanger le cavalier b3.}
+11. f5 Bc4 {Force l'échange des fous et soulage la position.}
+
+# Défense française
+id: francaise
+camp: noirs
+eco: C00–C19
+niveau: 2
+idee: Laisser le centre aux Blancs pour mieux l'attaquer. Solide, avec une contre-attaque bien définie contre d4.
+plan: Attaquer la base de la chaîne avec ...c5.
+plan: Attaquer la tête de la chaîne avec ...f6.
+plan: Résoudre le problème du mauvais fou c8.
+== avance | Variante d'avance (3.e5)
+1. e4 e6 {Prépare ...d5 avec un soutien solide.}
+2. d4 d5 {Conteste immédiatement le centre.}
+3. e5 c5 {On attaque la base de la chaîne : le pion d4.}
+4. c3 Nc6 {Un attaquant de plus sur d4.}
+5. Nf3 Qb6 {Vise d4 et b2 en même temps.}
+6. a3 c4 {Bloque l'aile dame : la case b3 est affaiblie.}
+7. Nbd2 Na5 {Contrôle b3 et empêche les Blancs de se libérer par b3.}
+== winawer | Variante Winawer (3...Fb4)
+1. e4 e6
+2. d4 d5
+3. Nc3 Bb4 {Cloue le cavalier et remet la pression sur e4.}
+4. e5 c5 {Attaque le centre, comme toujours.}
+5. a3 Bxc3+ {Donne le fou pour abîmer les pions blancs.}
+6. bxc3 Ne7 {Garde f5 et g6 sous la main.}
+7. Qg4 Qc7 {La variante empoisonnée : on laisse g7 pour un contre-jeu violent.}
+8. Qxg7 Rg8
+9. Qxh7 cxd4 {Ouvre le jeu contre le roi blanc resté au centre.}
+10. Ne2 Nbc6 {Attaque e5.}
+11. f4 dxc3 {Les Noirs ont un pion de moins, mais une activité énorme.}
+== tarrasch | Variante Tarrasch (3.Cd2)
+1. e4 e6
+2. d4 d5
+3. Nd2 Nf6 {Provoque e5 pour contre-attaquer.}
+4. e5 Nfd7
+5. Bd3 c5 {Attaque la base d4.}
+6. c3 Nc6
+7. Ne2 cxd4
+8. cxd4 f6 {Attaque maintenant la tête de la chaîne.}
+9. exf6 Nxf6 {Pièces actives contre un pion e6 un peu faible.}
+== echange | Variante d'échange (3.exd5)
+1. e4 e6
+2. d4 d5
+3. exd5 exd5 {Bonne nouvelle : le fou c8 est libéré.}
+4. Nf3 Nf6
+5. Bd3 Bd6
+6. O-O O-O
+7. Bg5 Bg4 {Symétrie complète : la partie se jouera au milieu de jeu.}
+
+# Défense Caro-Kann
+id: caro-kann
+camp: noirs
+eco: B10–B19
+niveau: 1
+idee: La solidité de la Française, sans enfermer le fou c8. Excellent choix contre 1.e4 pour jouer sûr.
+plan: Sortir le fou de cases blanches avant ...e6.
+plan: Attaquer le centre avec ...c5 au bon moment.
+plan: Viser des finales favorables grâce à une structure saine.
+== avance | Variante d'avance (3.e5)
+1. e4 c6 {Prépare ...d5 en gardant la diagonale c8-h3 ouverte.}
+2. d4 d5
+3. e5 Bf5 {Le fou sort avant ...e6 : tout l'intérêt de la Caro-Kann.}
+4. Nf3 e6
+5. Be2 c5 {Attaque la base de la chaîne.}
+6. Be3 cxd4
+7. Nxd4 Ne7 {Protège le fou f5 et prépare ...Cbc6.}
+8. O-O Nbc6 {Développement complet et pression sur d4 et e5.}
+== classique | Variante classique (4...Ff5)
+1. e4 c6
+2. d4 d5
+3. Nc3 dxe4
+4. Nxe4 Bf5 {Développe en attaquant le cavalier.}
+5. Ng3 Bg6
+6. h4 h6 {Offre la case h7 au fou.}
+7. Nf3 Nd7 {Empêche Ce5.}
+8. h5 Bh7
+9. Bd3 Bxd3
+10. Qxd3 e6 {Structure solide et sans faiblesse.}
+11. Bd2 Ngf6
+12. O-O-O Be7 {Prêt à roquer ; ...c5 viendra au bon moment.}
+== echange | Variante d'échange (4.Fd3)
+1. e4 c6
+2. d4 d5
+3. exd5 cxd5
+4. Bd3 Nc6 {Attaque d4.}
+5. c3 Nf6
+6. Bf4 Bg4 {Le fou sort activement.}
+7. Qb3 Qd7 {Protège b7 simplement.}
+8. Nd2 e6
+9. Ngf3 Bxf3
+10. Nxf3 Bd6 {Échange le fou actif des Blancs.}
+11. Bxd6 Qxd6 {Égalité confortable ; les Noirs pourront jouer ...b5-b4.}
+== panov | Attaque Panov (4.c4)
+1. e4 c6
+2. d4 d5
+3. exd5 cxd5
+4. c4 Nf6 {Soutient d5.}
+5. Nc3 e6 {Solide.}
+6. Nf3 Bb4 {Cloue le cavalier qui attaque d5.}
+7. cxd5 Nxd5 {Les Blancs ont un pion isolé en d4, cible à long terme.}
+8. Bd2 Nc6
+9. Bd3 Be7 {Recule pour défendre l'aile roi ; le roque suit.}
+
+# Défense scandinave
+id: scandinave
+camp: noirs
+eco: B01
+niveau: 1
+idee: Frapper le centre dès le premier coup. Facile à apprendre, car les Noirs imposent leur ouverture.
+plan: Structure solide ...c6 et ...e6.
+plan: Sortir le fou c8 avant ...e6.
+plan: Toujours garder une case de fuite pour la dame.
+== da5 | Ligne principale (3...Da5)
+1. e4 d5 {Attaque e4 sans attendre.}
+2. exd5 Qxd5
+3. Nc3 Qa5 {La dame reste active et cloue parfois le cavalier c3.}
+4. d4 Nf6
+5. Nf3 c6 {Ouvre une retraite à la dame par c7 ou d8.}
+6. Bc4 Bf5 {Le fou sort avant ...e6.}
+7. Bd2 e6
+8. Nd5 Qd8 {La dame recule ; le cavalier devra s'échanger.}
+9. Nxf6+ Qxf6 {Position solide et facile à jouer.}
+== dd6 | Variante moderne (3...Dd6)
+1. e4 d5
+2. exd5 Qxd5
+3. Nc3 Qd6 {Alternative moderne : la dame reste centrale.}
+4. d4 Nf6
+5. Nf3 a6 {Empêche Cb5 et prépare le grand roque.}
+6. g3 Bg4 {Cloue le cavalier f3, défenseur de d4.}
+7. Bg2 Nc6 {Augmente la pression sur d4.}
+8. O-O O-O-O {Roques opposés : la tour vise tout de suite d4.}
+== cf6 | Variante 2...Cf6
+1. e4 d5
+2. exd5 Nf6 {Reprendra du cavalier, sans exposer la dame.}
+3. d4 Nxd5
+4. Nf3 g6 {Le fou en g7 fera pression sur d4.}
+5. c4 Nb6
+6. Nc3 Bg7
+7. h3 O-O
+8. Be3 Nc6 {Attaque d4 et provoque d5.}
+
+# Défense est-indienne
+id: est-indienne
+camp: noirs
+eco: E60–E99
+niveau: 3
+idee: Laisser les Blancs bâtir un grand centre, puis l'attaquer. L'ouverture de combat par excellence contre 1.d4.
+plan: Frapper au centre par ...e5 ou ...c5.
+plan: Centre fermé : attaquer le roi par ...f5, ...f4 et ...g5.
+plan: Garder le puissant fou g7.
+== mar-del-plata | Classique, Mar del Plata
+1. d4 Nf6 {Empêche e4 immédiatement.}
+2. c4 g6 {Prépare le fianchetto.}
+3. Nc3 Bg7
+4. e4 d6 {Empêche e5.}
+5. Nf3 O-O {Le roi est à l'abri avant la bataille.}
+6. Be2 e5 {La poussée thématique ; le pion e5 est indirectement défendu.}
+7. O-O Nc6 {Force les Blancs à se décider au centre.}
+8. d5 Ne7 {Le cavalier rejoint l'aile roi.}
+9. Ne1 Nd7 {Dégage le pion f.}
+10. Be3 f5 {L'assaut commence.}
+11. f3 f4 {Gagne de l'espace avec un temps sur le fou.}
+12. Bf2 g5 {La marée de pions avance vers le roi blanc.}
+== samisch | Variante Sämisch (5.f3)
+1. d4 Nf6
+2. c4 g6
+3. Nc3 Bg7
+4. e4 d6
+5. f3 O-O
+6. Be3 c5 {Gambit moderne : on ouvre la diagonale du fou g7.}
+7. dxc5 dxc5
+8. Qxd8 Rxd8
+9. Bxc5 Nc6 {Un pion de moins, mais une activité et un contrôle de d4 excellents.}
+== fianchetto | Variante du fianchetto (g3)
+1. d4 Nf6
+2. c4 g6
+3. Nf3 Bg7
+4. g3 O-O
+5. Bg2 d6
+6. O-O Nbd7 {Prépare ...e5.}
+7. Nc3 e5
+8. e4 c6 {Contrôle d5 et ouvre b6 à la dame.}
+9. h3 Qb6 {Met la pression sur d4 et b2.}
+== quatre-pions | Attaque des quatre pions (5.f4)
+1. d4 Nf6
+2. c4 g6
+3. Nc3 Bg7
+4. e4 d6
+5. f4 O-O {Pas de panique : le centre blanc est grand, mais fragile.}
+6. Nf3 c5 {Frappe avant que les Blancs ne se consolident.}
+7. d5 e6 {Ouvre la colonne e contre ce centre avancé.}
+8. Be2 exd5
+9. cxd5 Bg4 {Prêt à échanger le cavalier qui soutient e5.}
+10. O-O Nbd7 {Contrôle e5, la case clé.}
+
+# Défense nimzo-indienne
+id: nimzo-indienne
+camp: noirs
+eco: E12–E59
+niveau: 2
+idee: Clouer le cavalier c3 pour contrôler e4. L'une des défenses les plus solides et respectées contre 1.d4.
+plan: Contrôler e4 avec les pièces plutôt qu'avec les pions.
+plan: Doubler les pions blancs en c3 et les attaquer.
+plan: Contre 3.Cf3, passer dans l'ouest-indienne avec ...b6.
+== rubinstein | Variante Rubinstein (4.e3)
+1. d4 Nf6
+2. c4 e6 {Ouvre la diagonale du fou f8.}
+3. Nc3 Bb4 {Le clouage nimzo-indien : e4 est empêché.}
+4. e3 O-O
+5. Bd3 d5 {Prend pied au centre.}
+6. Nf3 c5 {Attaque d4 : tension maximale au centre.}
+7. O-O Nc6
+8. a3 Bxc3
+9. bxc3 dxc4 {Force le fou à rejouer.}
+10. Bxc4 Qc7 {Vise c4 et prépare ...e5.}
+== classique | Variante classique (4.Dc2)
+1. d4 Nf6
+2. c4 e6
+3. Nc3 Bb4
+4. Qc2 O-O {Les Blancs évitent les pions doublés ; on se développe vite.}
+5. a3 Bxc3+
+6. Qxc3 b6 {Le fou ira en b7 pour contrôler e4.}
+7. Bg5 Bb7
+8. f3 h6 {Demande au fou de choisir.}
+9. Bh4 d5 {Empêche e4 et ouvre le jeu : les Noirs sont mieux développés.}
+== samisch | Variante Sämisch (4.a3)
+1. d4 Nf6
+2. c4 e6
+3. Nc3 Bb4
+4. a3 Bxc3+ {Les pions c doublés seront la cible.}
+5. bxc3 c5 {Fixe les pions doublés.}
+6. e3 Nc6
+7. Bd3 O-O
+8. Ne2 b6 {Prépare ...Fa6 contre c4.}
+9. e4 Ne8 {Évite le clouage Fg5 et prépare ...f5 en blocage.}
+10. O-O Ba6 {Attaque c4 ; le cavalier c6 ira en a5.}
+== ouest-indienne | Ouest-indienne (3.Cf3)
+1. d4 Nf6
+2. c4 e6
+3. Nf3 b6 {Sans cavalier en c3, plus de clouage : on contrôle e4 par b7 ou a6.}
+4. g3 Ba6 {Attaque c4 pour gêner le développement blanc.}
+5. b3 Bb4+ {Attire le fou en d2, où il est moins bien.}
+6. Bd2 Be7 {Ce recul est voulu : le fou d2 gêne ses propres pièces.}
+7. Bg2 c6 {Prépare ...d5 avec un soutien solide.}
+8. Bc3 d5 {Les Noirs ont un centre très stable.}
+
+# Défense slave
+id: slave
+camp: noirs
+eco: D10–D19
+niveau: 2
+idee: Soutenir d5 avec le pion c pour garder le fou c8 libre. Une réponse très solide au gambit dame.
+plan: Sortir le fou en f5 avant ...e6.
+plan: Prendre en c4 au bon moment pour gagner du temps.
+plan: Se libérer par ...c5 ou ...e5.
+== principale | Ligne principale (4...dxc4)
+1. d4 d5
+2. c4 c6 {Soutient d5 sans bloquer le fou c8.}
+3. Nf3 Nf6
+4. Nc3 dxc4 {Menace de garder le pion avec ...b5.}
+5. a4 Bf5 {Contrôle e4 et sort le fou.}
+6. e3 e6
+7. Bxc4 Bb4 {Exploite la case b4, affaiblie par a4.}
+8. O-O O-O
+9. Qe2 Nbd7
+10. e4 Bg6 {On laisse e4 : le fou g6 garde la pression sur ce pion.}
+== echange | Variante d'échange (3.cxd5)
+1. d4 d5
+2. c4 c6
+3. cxd5 cxd5
+4. Nc3 Nf6
+5. Bf4 Nc6
+6. e3 Bf5 {La symétrie est jouable, le fou est bien sorti.}
+7. Nf3 e6
+8. Bb5 Nd7 {Renforce c6 et évite Ce5.}
+== tranquille | Variante tranquille (4.e3)
+1. d4 d5
+2. c4 c6
+3. Nf3 Nf6
+4. e3 Bf5 {Les Blancs ont enfermé leur fou, pas nous.}
+5. Nc3 e6
+6. Nh4 Bg6 {Laisse prendre : la colonne h s'ouvrira pour la tour.}
+7. Nxg6 hxg6
+8. Bd3 Nbd7 {Position solide ; ...dxc4 ou ...e5 suivront.}
